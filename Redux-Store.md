@@ -1,7 +1,5 @@
  store = {
-
   session: {},
-
   spots: {
 
     allSpots: {
